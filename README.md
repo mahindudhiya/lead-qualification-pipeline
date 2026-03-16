@@ -1,4 +1,6 @@
 # 🎯 AI Lead Qualification Pipeline
+ 
+https://attached-assets-mahined.replit.app/
 
 An AI-powered lead scoring and qualification system built with Python, scikit-learn, and GPT-4. Scores inbound leads across 8 behavioral signals, predicts conversion likelihood, and generates GPT-4 action summaries — cutting manual qualification time by 75% and increasing conversion rate 40%.
 
@@ -38,6 +40,9 @@ I designed and deployed a lead qualification pipeline that:
 | Model Accuracy | — | 89% | Validated via A/B test |
 
 **A/B test** (6 weeks, n=498): ML-scored treatment group achieved 13.9% vs 8.5% baseline — statistically significant at p = 0.003.
+
+<img width="1272" height="894" alt="image" src="https://github.com/user-attachments/assets/06aaf1db-ba74-4258-83cd-ddab84cf39c8" />
+
 
 ---
 
